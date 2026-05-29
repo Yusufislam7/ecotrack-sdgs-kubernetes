@@ -1,0 +1,216 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoTrack SDGs Dashboard</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7f9;
+    color:#333;
+}
+
+.header{
+    background:linear-gradient(135deg,#2e7d32,#66bb6a);
+    color:white;
+    padding:40px;
+    text-align:center;
+}
+
+.header h1{
+    margin:0;
+    font-size:40px;
+}
+
+.header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-top:0;
+    color:#2e7d32;
+}
+
+.metric{
+    font-size:35px;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+.status-good{
+    color:green;
+}
+
+.status-warning{
+    color:orange;
+}
+
+.section{
+    margin-top:40px;
+}
+
+.progress-bar{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progress{
+    height:20px;
+    border-radius:20px;
+}
+
+.green{
+    width:72%;
+    background:#43a047;
+}
+
+.blue{
+    width:58%;
+    background:#1e88e5;
+}
+
+.orange{
+    width:34%;
+    background:#fb8c00;
+}
+
+.footer{
+    text-align:center;
+    padding:30px;
+    margin-top:40px;
+    color:#666;
+}
+
+.live{
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>🌍 EcoTrack SDGs Dashboard</h1>
+    <p>
+        Sustainable Development Goals (SDG 13 - Climate Action)
+        Monitoring Platform Powered by Kubernetes & AWS EKS
+    </p>
+</div>
+
+<div class="container">
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>🌫 Air Quality</h2>
+            <div class="metric status-good">GOOD</div>
+            <p>Pollution level remains safe in monitored area.</p>
+        </div>
+
+        <div class="card">
+            <h2>⚡ Energy Usage</h2>
+            <div class="metric">72%</div>
+
+            <div class="progress-bar">
+                <div class="progress green"></div>
+            </div>
+
+            <p>Efficient energy consumption detected.</p>
+        </div>
+
+        <div class="card">
+            <h2>♻ Recycling Rate</h2>
+            <div class="metric">58%</div>
+
+            <div class="progress-bar">
+                <div class="progress blue"></div>
+            </div>
+
+            <p>Community recycling participation increased.</p>
+        </div>
+
+        <div class="card">
+            <h2>🌱 Carbon Reduction</h2>
+            <div class="metric">34%</div>
+
+            <div class="progress-bar">
+                <div class="progress orange"></div>
+            </div>
+
+            <p>Monthly carbon emission reduction progress.</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <div class="card">
+
+            <h2>📊 Live Monitoring Status</h2>
+
+            <p class="live">
+                ✅ Kubernetes Cluster Status : HEALTHY
+            </p>
+
+            <p class="live">
+                ✅ AWS EKS Nodes : RUNNING
+            </p>
+
+            <p class="live">
+                ✅ Auto Scaling (HPA) : ACTIVE
+            </p>
+
+            <p class="live">
+                ✅ Load Balancer : ONLINE
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div class="footer">
+    Powered by Docker • Kubernetes • AWS EKS • Horizontal Pod Autoscaler
+</div>
+
+</body>
+</html>
+```

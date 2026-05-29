@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: sdgs-backend
+
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: sdgs-backend
+
+  template:
+    metadata:
+      labels:
+        app: sdgs-backend
+
+    spec:
+      containers:
+      - name: backend
+
+        image: nginxdemos/hello
+
+        ports:
+        - containerPort: 80
+
+        resources:
+          requests:
+            cpu: "100m"
+          limits:
+            cpu: "200m"
